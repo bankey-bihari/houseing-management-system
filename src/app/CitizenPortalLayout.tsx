@@ -54,7 +54,7 @@ export function CitizenPortalLayout() {
       <header className="bg-gradient-primary text-primary-foreground print:hidden">
         <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">
           <Link to="/portal" className="font-semibold">
-            BDA Housing — Citizen Portal
+            Smart HMS — Citizen Portal
           </Link>
           <div className="flex items-center gap-2">
             <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-white/10" aria-label="Notifications">

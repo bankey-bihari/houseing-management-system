@@ -17,7 +17,7 @@ export function PublicLayout() {
             <span className="flex size-8 items-center justify-center rounded-lg bg-gradient-primary text-primary-foreground">
               <Home className="size-4" />
             </span>
-            BDA Housing
+            Smart HMS
           </Link>
           <nav className="flex items-center gap-2">
             <Button asChild variant="ghost">
@@ -34,7 +34,7 @@ export function PublicLayout() {
       </main>
       <footer className="border-t border-border bg-card">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>© Bengaluru Development Authority — Housing Management System (prototype).</p>
+          <p>© Smart HMS (prototype).</p>
           <div className="flex items-center gap-4">
             <Link to="/showcase" className="hover:text-foreground hover:underline">
               Preview All User Roles →

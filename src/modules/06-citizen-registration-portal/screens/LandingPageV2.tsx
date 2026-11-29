@@ -528,7 +528,7 @@ export function LandingPageV2() {
           </div>
         </div>
         <div className="border-t border-background/10 px-6 py-4 text-center text-xs text-background/60">
-          © Bengaluru Development Authority — Housing Management System (prototype).
+          © Smart HMS (prototype).
         </div>
       </footer>
     </div>

@@ -14,7 +14,7 @@ export function Sidebar() {
     <aside className="sticky top-0 hidden h-svh w-64 shrink-0 flex-col bg-sidebar text-sidebar-foreground md:flex">
       <div className="flex h-14 shrink-0 items-center gap-2 border-b border-sidebar-border px-4">
         <span className="bg-gradient-primary size-6 rounded-md" />
-        <span className="font-semibold">BDA Housing</span>
+        <span className="font-semibold">Smart HMS</span>
       </div>
       <nav className="flex flex-1 flex-col gap-1 overflow-y-auto p-2">
         {items.map((item) => (
